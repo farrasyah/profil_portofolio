@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="h-screen bg-gradient-to-br from-green-950 via-emerald-900 to-black flex items-center justify-center">
+    <main className="min-h-screen bg-gradient-to-br from-green-950 via-emerald-900 to-black flex items-center justify-center px-6">
 
       <div className="w-[1100px]">
 
@@ -58,9 +58,9 @@ export default function Home() {
 
               <div className="mt-8 flex justify-center">
 
-                <button className="bg-green-500 hover:bg-green-600 px-8 py-3 rounded-full text-white">
+                <div className="bg-green-500 group-hover:bg-green-600 px-8 py-3 rounded-full text-white font-semibold">
                   Kunjungi
-                </button>
+                </div>
 
               </div>
 
@@ -94,14 +94,14 @@ export default function Home() {
               </h2>
 
               <p className="text-center text-gray-400 mt-2">
-                Web Developer
+                Mobile Developer
               </p>
 
               <div className="mt-8 flex justify-center">
 
-                <button className="bg-green-500 hover:bg-green-600 px-8 py-3 rounded-full text-white">
+                <div className="bg-green-500 group-hover:bg-green-600 px-8 py-3 rounded-full text-white font-semibold">
                   Kunjungi
-                </button>
+                </div>
 
               </div>
 
